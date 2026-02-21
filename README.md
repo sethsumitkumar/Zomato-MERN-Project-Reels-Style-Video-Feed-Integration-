@@ -32,7 +32,7 @@ The platform allows users to browse food content, watch short videos in a reels 
 ## ⚙️ Installation & Setup
 
 1. Clone the repository
-   git clone https://github.com/your-username/repository-name.git
+   git clone
 
 2. Navigate to project folder
    cd repository-name
