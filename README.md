@@ -26,12 +26,47 @@ The platform allows users to browse food content, watch short videos in a reels 
 
 ---
 
+ Installation Steps 
+
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository
+   git clone https://github.com/your-username/repository-name.git
+
+2. Navigate to project folder
+   cd repository-name
+
+3. Install dependencies for backend
+   npm install
+
+4. Install dependencies for frontend
+   cd client
+   npm install
+
+5. Run the project
+   npm start
+
+   --------------------------------------------
+
+   Folder Structure
+
+
+├── client (React Frontend)
+├── server (Node + Express Backend)
+├── models
+├── routes
+├── controllers
+└── database configuration
+
+----------------------------------------------
+
  📂 Project Objective
 
 The purpose of this project was to practice full-stack development using the MERN stack and to understand how modern platforms like YouTube Shorts and Instagram Reels integrate short-video feeds with content discovery systems.
 
 ---
 
-## 👨‍💻 Author
+ 👨‍💻 Author
 
-**Sumit Kumar**
+Sumit Kumar
